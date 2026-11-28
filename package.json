@@ -1,0 +1,17 @@
+{
+  "name": "@rickysinghmba/voice-notes-assistant",
+  "version": "0.1.0",
+  "description": "An OpenClaw agent that turns voice messages into tidy notes and tasks, with speech-to-text done on your own machine by a local whisper.cpp server.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rickysinghmba/openclaw-voice-notes-template.git"
+  },
+  "homepage": "https://github.com/rickysinghmba/openclaw-voice-notes-template#readme",
+  "bugs": "https://github.com/rickysinghmba/openclaw-voice-notes-template/issues",
+  "keywords": ["openclaw", "openclaw-template", "voice", "voice-notes", "whisper", "speech-to-text", "notes", "tasks", "local"],
+  "openclaw": {
+    "template": "CLAW.md"
+  }
+}
