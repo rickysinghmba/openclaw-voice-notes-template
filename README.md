@@ -77,6 +77,12 @@ This deletes the agent and its workspace, including your notes, so copy them
 first if you want to keep them. The Whisper plugin stays installed; remove it
 separately if you no longer need it.
 
+## Roadmap
+
+Planned next: tuning from real use, a weekly review, and optional calendar entries and push
+reminders. See
+[ROADMAP.md](https://github.com/rickysinghmba/openclaw-voice-notes-template/blob/main/ROADMAP.md).
+
 This project is not affiliated with OpenClaw or whisper.cpp.
 
 ## License
